@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import json
+import math
 from datetime import datetime
 from pathlib import Path
 
@@ -10,6 +11,7 @@ import streamlit as st
 
 from charts import render, theme
 
+# Kedro versioned dataset: one <UTC timestamp>/endings_summary.json per data pull.
 DATA = Path(__file__).resolve().parents[1] / "data" / "08_reporting" / "endings_summary.json"
 UNMARKED = "TheWorld only (no ending achievement)"
 MIN_CELL_N = 30  # rows with fewer players than this are grayed out
@@ -56,6 +58,7 @@ SECTIONS = [
     ("rushers", "Rushers"),
     ("completionists", "Completionists"),
     ("stops", "Where players stopped"),
+    ("changes", "Changes since the baseline"),
     ("method", "Sampling bias and caveats"),
 ]
 
@@ -72,6 +75,7 @@ SONGS = {
     "rushers": ("Born to Run", "Bruce Springsteen"),
     "completionists": ("(I Can't Get No) Satisfaction", "The Rolling Stones"),
     "stops": ("Stuck in the Middle with You", "Stealers Wheel"),
+    "changes": ("Changes", "David Bowie"),
     "method": ("Little Lies", "Fleetwood Mac"),
 }
 
@@ -134,12 +138,34 @@ a.nav span { color: var(--muted); font-family: 'Rajdhani', sans-serif; margin-ri
 
 
 @st.cache_data
-def load() -> dict:
-    return json.loads(DATA.read_text())
+def load(version: str) -> dict:
+    return json.loads((DATA / version / "endings_summary.json").read_text())
 
 
-S = load()
-RM = S["run_metrics"]
+def snapshot_date(version: str) -> str:
+    return datetime.fromtimestamp(load(version)["generated_at"]).strftime("%Y-%m-%d")
+
+
+def snapshot_name(version: str) -> str:
+    """The label from snapshots.json, or the date for a snapshot that has none."""
+    return SNAPSHOTS["labels"].get(version) or snapshot_date(version)
+
+
+def snapshot_label(version: str) -> str:
+    return f"{snapshot_name(version)} · {load(version)['run_metrics']['public_profiles']:,} public profiles"
+
+
+# Newest first. Kedro's version names are timestamps, so they sort as text.
+VERSIONS = sorted((p.parent.name for p in DATA.glob("*/endings_summary.json")), reverse=True)
+if not VERSIONS:
+    st.error(f"No data found in {DATA}. Run `kedro run` to build it.")
+    st.stop()
+# Optional: {"baseline": <version>, "labels": {<version>: <label>}}. Without it, there's no comparison section.
+_snap_file = DATA.parent / "snapshots.json"
+SNAPSHOTS = {"baseline": None, "labels": {}, **(json.loads(_snap_file.read_text()) if _snap_file.exists() else {})}
+BASELINE = SNAPSHOTS["baseline"] if SNAPSHOTS["baseline"] in VERSIONS else None
+# Open on the newest regular pull; the baseline is for comparing against.
+DEFAULT_VERSION = next((v for v in VERSIONS if v != BASELINE), VERSIONS[0])
 
 
 def fmt(n) -> str:
@@ -184,6 +210,12 @@ with st.sidebar:
     st.markdown("".join(f"<a class='nav' href='#{a}'><span>{i:02d}</span>{t}</a>" for i, (a, t) in enumerate(SECTIONS)),
                 unsafe_allow_html=True)
     st.divider()
+    VERSION = st.selectbox("Data snapshot", VERSIONS, index=VERSIONS.index(DEFAULT_VERSION),
+                           format_func=snapshot_label, key="snapshot",
+                           help="Each snapshot is one collection run. Pick an older one to see how the numbers "
+                                "have changed.")
+    S = load(VERSION)
+    RM = S["run_metrics"]
     CLEAN = st.toggle("Exclude flagged records", value=False,
                       help="A record is flagged when 8 or more achievements unlocked within one minute around an "
                            "ending, which is what unlock tools tend to do, or when an account finished an ending "
@@ -233,6 +265,10 @@ st.markdown(
     "2077 and Phantom Liberty has its own achievement, so the oldest ending achievement on a profile shows which "
     "ending that player saw first. For most people, that was their first playthrough. This page adds it up across "
     f"{fmt(RM['public_profiles'])} public Steam profiles.</p>", unsafe_allow_html=True)
+if len(VERSIONS) > 1:
+    st.caption(f"Showing: {snapshot_name(VERSION)}. Other collections are in the sidebar (open it with the » button "
+               "at the top left), and the Changes since the baseline section compares this one with the full set "
+               "of reviews.")
 
 st.markdown(f"""
 <div class='steps'>
@@ -660,8 +696,54 @@ render({"type": "hbars", "labelWidth": 400, "max": 100, "color": GRAY,
 how("This one only counts players who never finished. Each bar is the last story point they reached, and the "
     "highlighted bar is the most common place to stop. Hover to see how many hours those players had put in.")
 
-# ------------------------------------------------------------------------------------------------ 11 method
-header("method", 11, "Sampling bias and caveats",
+# ------------------------------------------------------------------------------------------------ 11 changes
+def change_rows(track: str, order: list[tuple], base: dict) -> list[dict]:
+    """First-ending share in this snapshot minus the baseline's, in percentage points. `margin` is the 95% range
+    that two independent samples of these sizes could differ by chance alone."""
+    fd, n = T[track]["first_ending_distribution"], T[track]["strict_sample_n"]
+    fb, nb = base[track]["first_ending_distribution"], base[track]["strict_sample_n"]
+    rows = []
+    for k, lab, _, c, _ in order:
+        if k not in fd and k not in fb:
+            continue
+        p, pb = fd.get(k, {}).get("pct", 0.0), fb.get(k, {}).get("pct", 0.0)
+        d = p - pb
+        margin = 196 * math.sqrt((p / 100) * (1 - p / 100) / n + (pb / 100) * (1 - pb / 100) / nb) if n and nb else 0
+        rows.append({"label": lab, "value": round(d, 2), "margin": round(margin, 2), "color": c,
+                     "display": f"{d:+.2f} pts",
+                     "tip": [["Baseline", pct(pb, 2)], ["This snapshot", pct(p, 2)], ["Change", f"{d:+.2f} points"],
+                             ["Could be chance up to", f"±{margin:.2f} points"]]})
+    return rows
+
+
+CHANGE_LEGEND = [{"label": "Range a change could reach by chance alone", "color": "#262624"}]
+header("changes", 11, "Changes since the baseline",
+       "The baseline is a collection of every review of the game. Comparing a newer, smaller collection of the most "
+       "recent reviews with it shows whether people who played lately pick different endings.", True)
+if not BASELINE:
+    callout("No baseline is set, so there's nothing to compare. Name one in data/08_reporting/snapshots.json.")
+elif VERSION == BASELINE:
+    callout("You're looking at the baseline itself. Pick another collection in the sidebar to compare it with the "
+            "baseline.")
+else:
+    B = load(BASELINE)["tracks_clean" if CLEAN else "tracks"]
+    st.markdown(f"<p class='lede'>{html.escape(snapshot_name(VERSION))} ({fmt(MAIN_T['strict_sample_n'])} main game "
+                f"finishers) against {html.escape(snapshot_name(BASELINE))} ({fmt(B['main']['strict_sample_n'])}).</p>",
+                unsafe_allow_html=True)
+    st.markdown("### Main game: first ending")
+    render({"type": "diverging", "rows": change_rows("main", MAIN, B), "labelWidth": 150, "legend": CHANGE_LEGEND})
+    with st.container(key="pl_changes"), theme("pl"):
+        st.markdown("### Phantom Liberty: first ending")
+        render({"type": "diverging", "rows": change_rows("pl", KINGS, B), "labelWidth": 150,
+                "legend": CHANGE_LEGEND})
+    how("Each bar is how much an ending's share of first endings moved, in percentage points: right means more "
+        "players saw it first than in the baseline, left means fewer. The gray band around zero is how far the two "
+        "could differ by chance, given how many players each one has. A faded bar falls inside it, so it isn't a "
+        "clear change. The recent reviews are also part of the baseline, which makes real changes look a little "
+        "smaller than they are.")
+
+# ------------------------------------------------------------------------------------------------ 12 method
+header("method", 12, "Sampling bias and caveats",
        "Private profiles hide achievements, but Steam still shows how long the reviewer has played. That lets the "
        "two groups be compared on hours.")
 sb = S["sampling_bias"]

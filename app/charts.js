@@ -345,7 +345,50 @@
     hover(g, d => tipHtml(d.title || d.x, d.tip), g);
   }
 
-  window.CHARTS = { segmented, dumbbell, heatmap, stacked, sankey, ranges, hbars, columns };
+  // ---------------------------------------------------------------- diverging bars (signed change around zero)
+  // rows: {label, value (signed), display, color, margin?, tip}. The faint band around zero spans ±margin: a change
+  // inside it could be chance, so its bar is drawn faded.
+  function diverging(root, s) {
+    const W = root.clientWidth, narrow = isNarrow(root);
+    const barH = narrow ? 16 : (s.rowHeight || 32) - 12, rowH = narrow ? 42 : (s.rowHeight || 32);
+    const labelW = narrow ? 0 : (s.labelWidth || 180), pad = narrow ? 4 : 64, top = 24, barY = narrow ? 20 : 0;
+    const H = top + rowH * s.rows.length + 4;
+    const svg = d3.select(root).append("svg").attr("width", W).attr("height", H);
+    const ext = s.max || d3.max(s.rows, r => Math.max(Math.abs(r.value), r.margin || 0)) * 1.1 || 1;
+    const x = d3.scaleLinear().domain([-ext, ext]).range([labelW + pad, W - pad]).nice();
+    const unit = s.unit ?? " pts";
+    svg.append("g").attr("transform", `translate(0,${top - 6})`)
+      .call(d3.axisTop(x).ticks(Math.max(2, Math.floor((W - labelW) / 90)))
+        .tickFormat(v => `${v > 0 ? "+" : ""}${v}${unit}`).tickSize(-(rowH * s.rows.length)))
+      .call(a => a.select(".domain").remove())
+      .call(a => a.selectAll("line").attr("stroke", d => (d === 0 ? AXIS : GRID)).attr("stroke-width", d => (d === 0 ? 2 : 1)))
+      .call(a => a.selectAll("text").attr("fill", MUTED).attr("font-size", 11));
+    const g = svg.selectAll("g.row").data(s.rows).join("g").attr("class", "row")
+      .attr("transform", (d, i) => `translate(0,${top + i * rowH + (narrow ? 0 : (rowH - barH) / 2)})`);
+    g.append("rect").attr("x", 0).attr("width", W).attr("height", rowH).attr("fill", "transparent");
+    if (narrow) {
+      g.append("text").attr("x", 0).attr("y", 13).attr("fill", TEXT2).attr("font-size", 12)
+        .text(d => fitText(svg, d.label, 12, W - textWidth(svg, d.display, 12) - 14));
+      g.append("text").attr("x", W - 2).attr("y", 13).attr("text-anchor", "end").attr("fill", TEXT)
+        .attr("font-size", 12).text(d => d.display);
+    } else {
+      g.append("text").attr("x", labelW - 12).attr("y", barH / 2 + 4).attr("text-anchor", "end").attr("fill", TEXT2)
+        .attr("font-size", 13).text(d => d.label);
+    }
+    g.filter(d => d.margin).append("rect").attr("x", d => x(-d.margin)).attr("y", barY - 3)
+      .attr("width", d => x(d.margin) - x(-d.margin)).attr("height", barH + 6).attr("fill", EMPTY);
+    const inside = d => d.margin && Math.abs(d.value) <= d.margin;
+    g.append("rect").attr("x", d => Math.min(x(0), x(d.value))).attr("y", barY)
+      .attr("width", d => Math.max(2, Math.abs(x(d.value) - x(0)))).attr("height", barH).attr("rx", 3)
+      .attr("fill", d => d.color || s.color || "#3987e5").attr("opacity", d => (inside(d) ? 0.4 : 1));
+    if (!narrow) g.append("text").attr("x", d => x(d.value) + (d.value < 0 ? -8 : 8)).attr("y", barH / 2 + 4)
+      .attr("text-anchor", d => (d.value < 0 ? "end" : "start")).attr("fill", d => (inside(d) ? MUTED : TEXT))
+      .attr("font-size", 12).text(d => d.display);
+    hover(g, d => tipHtml(d.label, d.tip, d.note), g);
+    if (s.legend) legend(root, s.legend);
+  }
+
+  window.CHARTS = { segmented, dumbbell, heatmap, stacked, sankey, ranges, hbars, columns, diverging };
 
   // Streamlit's own size script (st.iframe height="content") takes the max of several measurements, including
   // documentElement.scrollHeight, which never drops below the frame's current height. Frames can grow but not

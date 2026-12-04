@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+
+# Collected data, checkpoint, and generated outputs (contain SteamIDs)
+output/
+data/**
+!data/**/
+!data/**/.gitkeep
+# Aggregates only (no SteamIDs); the deployed dashboard reads every version of it.
+!data/08_reporting/endings_summary.json/*/endings_summary.json
+# Snapshot labels and which one is the baseline (see the README).
+!data/08_reporting/snapshots.json
+*.sqlite
+*.sqlite-journal
+*.jsonl
+*.parquet
+
+# Kedro local config and tooling state
+conf/local/**
+!conf/local/.gitkeep
+conf/**/*credentials*
+.viz/
+.telemetry
+
+# Internal session notes (contain local paths / usernames)
+HANDOFF.md
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

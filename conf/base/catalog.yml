@@ -32,6 +32,9 @@ candidate_summary:
   copy_mode: assign
 
 # Output: aggregates only, read by the dashboard.
+# Versioned: each run adds data/08_reporting/endings_summary.json/<UTC timestamp>/endings_summary.json and keeps the
+# older ones, so the dashboard can switch between data pulls. Delete versions from test runs before committing.
 endings_summary:
   type: json.JSONDataset
   filepath: data/08_reporting/endings_summary.json
+  versioned: true
