@@ -2,15 +2,15 @@
 
 This is a data project made entirely out of curiosity and for fun, because I'm a little obsessive about Cyberpunk 2077. I read Steam achievement unlock times from public profiles of people who reviewed Cyberpunk 2077, and treat the earliest ending achievement as the first ending to figure out which endings people tend to pick on their first playthrough.
 
-Live dashboard: https://cyberpunk-stats.streamlit.app/
+Live dashboard: <!-- add the Streamlit Cloud link here -->
 
 This project is not affiliated with CD PROJEKT RED.
 
 ## How it works
 
 1. The collector command `cyberpunk-stats-collect` reads the game's Steam reviews to find profiles, then fetches each public profile's achievements from the Steam Web API into a resumable SQLite checkpoint at `data/01_raw/checkpoint.sqlite`.
-2. A [Kedro](https://kedro.org/) project (`kedro run`) with three pipelines, ingest, classification and endings, turns the checkpoint into `data/08_reporting/endings_summary.json`. The output holds aggregates only, with no SteamIDs inside.
-3. A Streamlit app in `app/` draws the dashboard from that JSON with D3 charts.
+2. A [Kedro](https://kedro.org/) project (`kedro run`) with three pipelines, ingest, classification and endings, turns the checkpoint into a new snapshot under `data/08_reporting/endings_summary.json/`. The output holds aggregates only, with no SteamIDs inside.
+3. A Streamlit app in `app/` draws the dashboard from that JSON with D3 charts. A selector in the sidebar switches between snapshots, and a comparison section shows how the newest pull differs from the baseline built from every review.
 
 The collector stays separate from Kedro because it is long-running, rate-limited, and resumable. It needs network access and an API key. Kedro handles the reproducible analysis part.
 
@@ -22,7 +22,7 @@ Reviewers may care about the game more than the average player. That possible bi
 
 ## Just looking at the dashboard locally
 
-The repo already includes `data/08_reporting/endings_summary.json`, so you can skip the collection step. Install the app dependencies and run:
+The repo already includes the summaries from past collections in `data/08_reporting/endings_summary.json/`, so you can skip the collection step. Install the app dependencies and run:
 
 ```bash
 pip install -r app/requirements.txt
@@ -86,6 +86,31 @@ kedro run
 
 Kedro reads the checkpoint from `data/01_raw/checkpoint.sqlite`. If you saved it somewhere else with `--checkpoint`, move it there or change the path in `conf/base/catalog.yml`.
 
+The summary is a [versioned Kedro dataset](https://docs.kedro.org/en/stable/data/data_catalog.html#dataset-versioning): each run writes `data/08_reporting/endings_summary.json/<UTC timestamp>/endings_summary.json` and keeps the earlier ones. The dashboard lists every version. Delete versions left over from test runs before you commit.
+
+### Snapshots and the baseline
+
+The plan is one large baseline built from every review, plus a fresh pull of the most recent reviews about every 6 months. The dashboard's "Changes since the baseline" section shows how each first-ending share moved between the baseline and the snapshot being viewed.
+
+For each new recent pull:
+
+1. Move the old `data/01_raw/checkpoint.sqlite` away. Don't use `--resume`: the checkpoint remembers which reviews it has seen and where it stopped in the feed, so the newest reviews would be skipped.
+2. Run `cyberpunk-stats-collect --target-samples 100000`. The target counts players who finished an ending, not reviews, so expect to read around 270k reviews.
+3. Run `kedro run` to add the new snapshot.
+4. Give it a label in `data/08_reporting/snapshots.json`:
+
+```json
+{
+  "baseline": "2026-11-26T23.51.26.000Z",
+  "labels": {
+    "2026-11-26T23.51.26.000Z": "Every review, up to 2026-11-26",
+    "2026-11-16T23.53.41.000Z": "Most recent reviews, 2026-11-16"
+  }
+}
+```
+
+The keys are the version folder names. `baseline` names the snapshot to compare against. The dashboard opens on the newest snapshot that isn't the baseline. A snapshot without a label is shown by its date.
+
 Then launch the dashboard:
 
 ```bash
@@ -128,7 +153,7 @@ A record is flagged when 8 or more achievements unlock within 60 seconds around 
 app/                                Streamlit dashboard and D3 charts
 conf/base/                          Kedro catalog and parameters
 data/01_raw/                        SQLite checkpoint from the collector
-data/08_reporting/                  Aggregated JSON output for the dashboard
+data/08_reporting/                  Aggregated JSON output for the dashboard, one version per collection
 src/cyberpunk_stats/
   collect/                          Steam API client, checkpoint and the collector command
   domain/                           Game constants and ending classification, shared by both halves
@@ -148,7 +173,7 @@ pytest
 
 ## Privacy
 
-The checkpoint holds SteamIDs and raw achievement lists. It is gitignored, along with everything in `data/` except `endings_summary.json`. The `endings_summary.json` file contains only aggregates. Private profiles can't be read, so the collector only records that they're private, and the only thing used from them is the playtime shown on their review. Nothing is published per player.
+The checkpoint holds SteamIDs and raw achievement lists. It is gitignored, along with everything in `data/` except the `endings_summary.json` snapshots. Those contain only aggregates. Private profiles can't be read, so the collector only records that they're private, and the only thing used from them is the playtime shown on their review. Nothing is published per player.
 
 ## Caveats
 

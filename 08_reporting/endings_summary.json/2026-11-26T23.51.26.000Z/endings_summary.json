@@ -1,0 +1,2433 @@
+{
+  "appid": 1091500,
+  "generated_at": 1795737086,
+  "achievement_mapping": {
+    "TheStar": "TheStar",
+    "TheSun": "TheSun",
+    "Temperance": "Temperance",
+    "TheDevil": "TheDevil",
+    "TheTower": "TheTower",
+    "KingOfTheWands": "KingOfTheWands",
+    "KingOfTheCups": "KingOfTheCups",
+    "KingOfTheSwords": "KingOfTheSwords",
+    "KingOfThePentacles": "KingOfThePentacles",
+    "TheWorld": "TheWorld"
+  },
+  "run_metrics": {
+    "reviews_seen": 1014859,
+    "review_pages": 10152,
+    "filtered_low_playtime": 0,
+    "duplicate_reviewers": 3,
+    "candidates_discovered": 1014856,
+    "ids_queried": 1014856,
+    "pending": 0,
+    "private_profiles": 467515,
+    "private_pct_of_queried": 46.07,
+    "no_stats": 35,
+    "errors": 0,
+    "public_profiles": 547306,
+    "never_finished_either": 120832,
+    "completed_any": 426474,
+    "no_world_late_story": 51514,
+    "base_ending_no_world": 2000,
+    "flag_burst": 38609,
+    "flag_low_playtime": 954,
+    "flagged_any": 38992
+  },
+  "flag_config": {
+    "burst_count": 8,
+    "burst_window_s": 60,
+    "low_playtime_mins": 900
+  },
+  "tracks": {
+    "main": {
+      "title": "Main game",
+      "completed_runs": 418728,
+      "offline_sync_ties": 35725,
+      "strict_sample_n": 383003,
+      "first_ending_distribution": {
+        "TheWorld only (no ending achievement)": {
+          "count": 106121,
+          "pct": 27.71
+        },
+        "TheSun": {
+          "count": 96956,
+          "pct": 25.31
+        },
+        "TheStar": {
+          "count": 95012,
+          "pct": 24.81
+        },
+        "Temperance": {
+          "count": 46873,
+          "pct": 12.24
+        },
+        "TheDevil": {
+          "count": 25260,
+          "pct": 6.6
+        },
+        "TheTower": {
+          "count": 12781,
+          "pct": 3.34
+        }
+      },
+      "unlock_rates": {
+        "TheStar": {
+          "count": 203031,
+          "pct": 53.01
+        },
+        "TheSun": {
+          "count": 212452,
+          "pct": 55.47
+        },
+        "Temperance": {
+          "count": 170894,
+          "pct": 44.62
+        },
+        "TheDevil": {
+          "count": 105438,
+          "pct": 27.53
+        },
+        "TheTower": {
+          "count": 103836,
+          "pct": 27.11
+        },
+        "TheWorld": {
+          "count": 378211,
+          "pct": 98.75
+        }
+      },
+      "first_vs_unlock_gap": {
+        "TheStar": {
+          "first_ending_pct": 24.81,
+          "unlock_pct": 53.01,
+          "inflation_pp": 28.2,
+          "inflation_ratio": 2.14
+        },
+        "TheSun": {
+          "first_ending_pct": 25.31,
+          "unlock_pct": 55.47,
+          "inflation_pp": 30.16,
+          "inflation_ratio": 2.19
+        },
+        "Temperance": {
+          "first_ending_pct": 12.24,
+          "unlock_pct": 44.62,
+          "inflation_pp": 32.38,
+          "inflation_ratio": 3.65
+        },
+        "TheDevil": {
+          "first_ending_pct": 6.6,
+          "unlock_pct": 27.53,
+          "inflation_pp": 20.93,
+          "inflation_ratio": 4.17
+        },
+        "TheTower": {
+          "first_ending_pct": 3.34,
+          "unlock_pct": 27.11,
+          "inflation_pp": 23.77,
+          "inflation_ratio": 8.12
+        }
+      },
+      "transitions": {
+        "Temperance": {
+          "n": 46873,
+          "transition_types": {
+            "save_reload_sweep": {
+              "count": 9545,
+              "pct": 20.36
+            },
+            "separate_playthrough": {
+              "count": 19941,
+              "pct": 42.54
+            },
+            "no_second_ending": {
+              "count": 17387,
+              "pct": 37.09
+            }
+          },
+          "second_ending": {
+            "TheStar": 9789,
+            "TheSun": 13467,
+            "TheTower": 3020,
+            "TheDevil": 3210
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 4073,
+              "pct": 8.69
+            },
+            "TheSun": {
+              "count": 5592,
+              "pct": 11.93
+            },
+            "TheDevil": {
+              "count": 1139,
+              "pct": 2.43
+            },
+            "TheTower": {
+              "count": 184,
+              "pct": 0.39
+            }
+          }
+        },
+        "TheDevil": {
+          "n": 25260,
+          "transition_types": {
+            "no_second_ending": {
+              "count": 8215,
+              "pct": 32.52
+            },
+            "separate_playthrough": {
+              "count": 14303,
+              "pct": 56.62
+            },
+            "save_reload_sweep": {
+              "count": 2742,
+              "pct": 10.86
+            }
+          },
+          "second_ending": {
+            "Temperance": 4570,
+            "TheSun": 6164,
+            "TheStar": 4798,
+            "TheTower": 1513
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 1081,
+              "pct": 4.28
+            },
+            "TheSun": {
+              "count": 1353,
+              "pct": 5.36
+            },
+            "Temperance": {
+              "count": 1366,
+              "pct": 5.41
+            },
+            "TheTower": {
+              "count": 69,
+              "pct": 0.27
+            }
+          }
+        },
+        "TheStar": {
+          "n": 95012,
+          "transition_types": {
+            "no_second_ending": {
+              "count": 44542,
+              "pct": 46.88
+            },
+            "separate_playthrough": {
+              "count": 43316,
+              "pct": 45.59
+            },
+            "save_reload_sweep": {
+              "count": 7154,
+              "pct": 7.53
+            }
+          },
+          "second_ending": {
+            "TheDevil": 5999,
+            "TheSun": 19080,
+            "TheTower": 7177,
+            "Temperance": 18214
+          },
+          "unlocked_within_4h_of_first": {
+            "TheSun": {
+              "count": 1997,
+              "pct": 2.1
+            },
+            "Temperance": {
+              "count": 5505,
+              "pct": 5.79
+            },
+            "TheDevil": {
+              "count": 1128,
+              "pct": 1.19
+            },
+            "TheTower": {
+              "count": 195,
+              "pct": 0.21
+            }
+          }
+        },
+        "TheSun": {
+          "n": 96956,
+          "transition_types": {
+            "separate_playthrough": {
+              "count": 44030,
+              "pct": 45.41
+            },
+            "no_second_ending": {
+              "count": 41760,
+              "pct": 43.07
+            },
+            "save_reload_sweep": {
+              "count": 11166,
+              "pct": 11.52
+            }
+          },
+          "second_ending": {
+            "TheDevil": 7529,
+            "TheStar": 16556,
+            "Temperance": 23693,
+            "TheTower": 7418
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 2975,
+              "pct": 3.07
+            },
+            "Temperance": {
+              "count": 8104,
+              "pct": 8.36
+            },
+            "TheDevil": {
+              "count": 1712,
+              "pct": 1.77
+            },
+            "TheTower": {
+              "count": 367,
+              "pct": 0.38
+            }
+          }
+        },
+        "TheTower": {
+          "n": 12781,
+          "transition_types": {
+            "save_reload_sweep": {
+              "count": 1090,
+              "pct": 8.53
+            },
+            "no_second_ending": {
+              "count": 3284,
+              "pct": 25.69
+            },
+            "separate_playthrough": {
+              "count": 8407,
+              "pct": 65.78
+            }
+          },
+          "second_ending": {
+            "TheSun": 3300,
+            "TheStar": 2128,
+            "TheDevil": 1865,
+            "Temperance": 2204
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 295,
+              "pct": 2.31
+            },
+            "TheSun": {
+              "count": 504,
+              "pct": 3.94
+            },
+            "Temperance": {
+              "count": 401,
+              "pct": 3.14
+            },
+            "TheDevil": {
+              "count": 285,
+              "pct": 2.23
+            }
+          }
+        },
+        "TheWorld only (no ending achievement)": {
+          "n": 106121,
+          "transition_types": {
+            "separate_playthrough": {
+              "count": 53545,
+              "pct": 50.46
+            },
+            "no_second_ending": {
+              "count": 48521,
+              "pct": 45.72
+            },
+            "save_reload_sweep": {
+              "count": 4055,
+              "pct": 3.82
+            }
+          },
+          "second_ending": {
+            "TheStar": 16809,
+            "TheSun": 19322,
+            "Temperance": 13174,
+            "TheTower": 6299,
+            "TheDevil": 1996
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 1658,
+              "pct": 1.56
+            },
+            "TheSun": {
+              "count": 1826,
+              "pct": 1.72
+            },
+            "Temperance": {
+              "count": 1333,
+              "pct": 1.26
+            },
+            "TheDevil": {
+              "count": 158,
+              "pct": 0.15
+            },
+            "TheTower": {
+              "count": 78,
+              "pct": 0.07
+            }
+          }
+        }
+      },
+      "devil_total": {
+        "achievement_count": 25260,
+        "achievement_pct": 6.6,
+        "no_achievement_count": 106121,
+        "no_achievement_pct": 27.71,
+        "total_count": 131381,
+        "total_pct": 34.3,
+        "glitch_estimate": {
+          "co_sync_first_endings": 238841,
+          "world_missing_star_sun": {
+            "count": 289,
+            "n": 191968,
+            "pct": 0.15
+          },
+          "world_missing_star_sun_temperance": {
+            "count": 2604,
+            "n": 238841,
+            "pct": 1.09
+          },
+          "star_without_panam": {
+            "never": 812,
+            "later": 750,
+            "n": 95012,
+            "pct": 1.64
+          },
+          "failure_rate_low_pct": 0.15,
+          "failure_rate_high_pct": 1.64,
+          "expected_glitched_low": 360,
+          "expected_glitched_high": 3927
+        },
+        "adjusted_low_count": 127454,
+        "adjusted_low_pct": 33.28,
+        "adjusted_high_count": 131021,
+        "adjusted_high_pct": 34.21,
+        "floors": {
+          "rushers_count": 59245,
+          "rushers_pct": 15.47,
+          "neither_questline_count": 92284,
+          "neither_questline_pct": 24.09
+        }
+      }
+    },
+    "pl": {
+      "title": "Phantom Liberty",
+      "completed_runs": 224699,
+      "offline_sync_ties": 27649,
+      "strict_sample_n": 197050,
+      "first_ending_distribution": {
+        "KingOfTheWands": {
+          "count": 100620,
+          "pct": 51.06
+        },
+        "KingOfTheSwords": {
+          "count": 42029,
+          "pct": 21.33
+        },
+        "KingOfThePentacles": {
+          "count": 33863,
+          "pct": 17.18
+        },
+        "KingOfTheCups": {
+          "count": 20538,
+          "pct": 10.42
+        }
+      },
+      "unlock_rates": {
+        "KingOfTheWands": {
+          "count": 137103,
+          "pct": 69.58
+        },
+        "KingOfTheCups": {
+          "count": 68884,
+          "pct": 34.96
+        },
+        "KingOfTheSwords": {
+          "count": 88247,
+          "pct": 44.78
+        },
+        "KingOfThePentacles": {
+          "count": 83842,
+          "pct": 42.55
+        }
+      },
+      "first_vs_unlock_gap": {
+        "KingOfTheWands": {
+          "first_ending_pct": 51.06,
+          "unlock_pct": 69.58,
+          "inflation_pp": 18.52,
+          "inflation_ratio": 1.36
+        },
+        "KingOfTheCups": {
+          "first_ending_pct": 10.42,
+          "unlock_pct": 34.96,
+          "inflation_pp": 24.54,
+          "inflation_ratio": 3.36
+        },
+        "KingOfTheSwords": {
+          "first_ending_pct": 21.33,
+          "unlock_pct": 44.78,
+          "inflation_pp": 23.45,
+          "inflation_ratio": 2.1
+        },
+        "KingOfThePentacles": {
+          "first_ending_pct": 17.18,
+          "unlock_pct": 42.55,
+          "inflation_pp": 25.37,
+          "inflation_ratio": 2.48
+        }
+      },
+      "transitions": {
+        "KingOfTheCups": {
+          "n": 20538,
+          "transition_types": {
+            "no_second_ending": {
+              "count": 10304,
+              "pct": 50.17
+            },
+            "save_reload_sweep": {
+              "count": 4511,
+              "pct": 21.96
+            },
+            "separate_playthrough": {
+              "count": 5723,
+              "pct": 27.87
+            }
+          },
+          "second_ending": {
+            "KingOfThePentacles": 6734,
+            "KingOfTheSwords": 765,
+            "KingOfTheWands": 2735
+          },
+          "unlocked_within_4h_of_first": {
+            "KingOfTheWands": {
+              "count": 506,
+              "pct": 2.46
+            },
+            "KingOfTheSwords": {
+              "count": 418,
+              "pct": 2.04
+            },
+            "KingOfThePentacles": {
+              "count": 4360,
+              "pct": 21.23
+            }
+          }
+        },
+        "KingOfThePentacles": {
+          "n": 33863,
+          "transition_types": {
+            "separate_playthrough": {
+              "count": 11149,
+              "pct": 32.92
+            },
+            "no_second_ending": {
+              "count": 20038,
+              "pct": 59.17
+            },
+            "save_reload_sweep": {
+              "count": 2676,
+              "pct": 7.9
+            }
+          },
+          "second_ending": {
+            "KingOfTheWands": 6778,
+            "KingOfTheCups": 5750,
+            "KingOfTheSwords": 1297
+          },
+          "unlocked_within_4h_of_first": {
+            "KingOfTheWands": {
+              "count": 397,
+              "pct": 1.17
+            },
+            "KingOfTheCups": {
+              "count": 2499,
+              "pct": 7.38
+            },
+            "KingOfTheSwords": {
+              "count": 293,
+              "pct": 0.87
+            }
+          }
+        },
+        "KingOfTheSwords": {
+          "n": 42029,
+          "transition_types": {
+            "no_second_ending": {
+              "count": 21442,
+              "pct": 51.02
+            },
+            "separate_playthrough": {
+              "count": 12875,
+              "pct": 30.63
+            },
+            "save_reload_sweep": {
+              "count": 7712,
+              "pct": 18.35
+            }
+          },
+          "second_ending": {
+            "KingOfTheCups": 3031,
+            "KingOfThePentacles": 3678,
+            "KingOfTheWands": 13878
+          },
+          "unlocked_within_4h_of_first": {
+            "KingOfTheWands": {
+              "count": 7617,
+              "pct": 18.12
+            },
+            "KingOfTheCups": {
+              "count": 312,
+              "pct": 0.74
+            },
+            "KingOfThePentacles": {
+              "count": 337,
+              "pct": 0.8
+            }
+          }
+        },
+        "KingOfTheWands": {
+          "n": 100620,
+          "transition_types": {
+            "separate_playthrough": {
+              "count": 24472,
+              "pct": 24.32
+            },
+            "no_second_ending": {
+              "count": 57699,
+              "pct": 57.34
+            },
+            "save_reload_sweep": {
+              "count": 18449,
+              "pct": 18.34
+            }
+          },
+          "second_ending": {
+            "KingOfTheCups": 8260,
+            "KingOfTheSwords": 26236,
+            "KingOfThePentacles": 8425
+          },
+          "unlocked_within_4h_of_first": {
+            "KingOfTheCups": {
+              "count": 1166,
+              "pct": 1.16
+            },
+            "KingOfTheSwords": {
+              "count": 17918,
+              "pct": 17.81
+            },
+            "KingOfThePentacles": {
+              "count": 1169,
+              "pct": 1.16
+            }
+          }
+        }
+      }
+    }
+  },
+  "tracks_clean": {
+    "main": {
+      "title": "Main game",
+      "completed_runs": 379777,
+      "offline_sync_ties": 11182,
+      "strict_sample_n": 368595,
+      "first_ending_distribution": {
+        "TheWorld only (no ending achievement)": {
+          "count": 102348,
+          "pct": 27.77
+        },
+        "TheSun": {
+          "count": 93565,
+          "pct": 25.38
+        },
+        "TheStar": {
+          "count": 91678,
+          "pct": 24.87
+        },
+        "Temperance": {
+          "count": 44522,
+          "pct": 12.08
+        },
+        "TheDevil": {
+          "count": 23900,
+          "pct": 6.48
+        },
+        "TheTower": {
+          "count": 12582,
+          "pct": 3.41
+        }
+      },
+      "unlock_rates": {
+        "TheStar": {
+          "count": 194526,
+          "pct": 52.77
+        },
+        "TheSun": {
+          "count": 202892,
+          "pct": 55.04
+        },
+        "Temperance": {
+          "count": 160362,
+          "pct": 43.51
+        },
+        "TheDevil": {
+          "count": 96742,
+          "pct": 26.25
+        },
+        "TheTower": {
+          "count": 98011,
+          "pct": 26.59
+        },
+        "TheWorld": {
+          "count": 364522,
+          "pct": 98.89
+        }
+      },
+      "first_vs_unlock_gap": {
+        "TheStar": {
+          "first_ending_pct": 24.87,
+          "unlock_pct": 52.77,
+          "inflation_pp": 27.9,
+          "inflation_ratio": 2.12
+        },
+        "TheSun": {
+          "first_ending_pct": 25.38,
+          "unlock_pct": 55.04,
+          "inflation_pp": 29.66,
+          "inflation_ratio": 2.17
+        },
+        "Temperance": {
+          "first_ending_pct": 12.08,
+          "unlock_pct": 43.51,
+          "inflation_pp": 31.43,
+          "inflation_ratio": 3.6
+        },
+        "TheDevil": {
+          "first_ending_pct": 6.48,
+          "unlock_pct": 26.25,
+          "inflation_pp": 19.77,
+          "inflation_ratio": 4.05
+        },
+        "TheTower": {
+          "first_ending_pct": 3.41,
+          "unlock_pct": 26.59,
+          "inflation_pp": 23.18,
+          "inflation_ratio": 7.8
+        }
+      },
+      "transitions": {
+        "Temperance": {
+          "n": 44522,
+          "transition_types": {
+            "save_reload_sweep": {
+              "count": 9190,
+              "pct": 20.64
+            },
+            "separate_playthrough": {
+              "count": 18666,
+              "pct": 41.93
+            },
+            "no_second_ending": {
+              "count": 16666,
+              "pct": 37.43
+            }
+          },
+          "second_ending": {
+            "TheStar": 9334,
+            "TheSun": 12798,
+            "TheTower": 2857,
+            "TheDevil": 2867
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 3903,
+              "pct": 8.77
+            },
+            "TheSun": {
+              "count": 5380,
+              "pct": 12.08
+            },
+            "TheDevil": {
+              "count": 1086,
+              "pct": 2.44
+            },
+            "TheTower": {
+              "count": 169,
+              "pct": 0.38
+            }
+          }
+        },
+        "TheDevil": {
+          "n": 23900,
+          "transition_types": {
+            "no_second_ending": {
+              "count": 7856,
+              "pct": 32.87
+            },
+            "separate_playthrough": {
+              "count": 13450,
+              "pct": 56.28
+            },
+            "save_reload_sweep": {
+              "count": 2594,
+              "pct": 10.85
+            }
+          },
+          "second_ending": {
+            "Temperance": 4206,
+            "TheSun": 5843,
+            "TheStar": 4580,
+            "TheTower": 1415
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 1040,
+              "pct": 4.35
+            },
+            "TheSun": {
+              "count": 1294,
+              "pct": 5.41
+            },
+            "Temperance": {
+              "count": 1275,
+              "pct": 5.33
+            },
+            "TheTower": {
+              "count": 66,
+              "pct": 0.28
+            }
+          }
+        },
+        "TheStar": {
+          "n": 91678,
+          "transition_types": {
+            "no_second_ending": {
+              "count": 44372,
+              "pct": 48.4
+            },
+            "separate_playthrough": {
+              "count": 40448,
+              "pct": 44.12
+            },
+            "save_reload_sweep": {
+              "count": 6858,
+              "pct": 7.48
+            }
+          },
+          "second_ending": {
+            "TheDevil": 5253,
+            "TheSun": 18074,
+            "TheTower": 7043,
+            "Temperance": 16936
+          },
+          "unlocked_within_4h_of_first": {
+            "TheSun": {
+              "count": 1893,
+              "pct": 2.06
+            },
+            "Temperance": {
+              "count": 5273,
+              "pct": 5.75
+            },
+            "TheDevil": {
+              "count": 1072,
+              "pct": 1.17
+            },
+            "TheTower": {
+              "count": 182,
+              "pct": 0.2
+            }
+          }
+        },
+        "TheSun": {
+          "n": 93565,
+          "transition_types": {
+            "separate_playthrough": {
+              "count": 41347,
+              "pct": 44.19
+            },
+            "no_second_ending": {
+              "count": 41453,
+              "pct": 44.3
+            },
+            "save_reload_sweep": {
+              "count": 10765,
+              "pct": 11.51
+            }
+          },
+          "second_ending": {
+            "TheDevil": 6684,
+            "TheStar": 15902,
+            "Temperance": 22253,
+            "TheTower": 7273
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 2855,
+              "pct": 3.05
+            },
+            "Temperance": {
+              "count": 7796,
+              "pct": 8.33
+            },
+            "TheDevil": {
+              "count": 1642,
+              "pct": 1.75
+            },
+            "TheTower": {
+              "count": 362,
+              "pct": 0.39
+            }
+          }
+        },
+        "TheTower": {
+          "n": 12582,
+          "transition_types": {
+            "save_reload_sweep": {
+              "count": 1068,
+              "pct": 8.49
+            },
+            "no_second_ending": {
+              "count": 3248,
+              "pct": 25.81
+            },
+            "separate_playthrough": {
+              "count": 8266,
+              "pct": 65.7
+            }
+          },
+          "second_ending": {
+            "TheSun": 3251,
+            "TheStar": 2107,
+            "TheDevil": 1829,
+            "Temperance": 2147
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 289,
+              "pct": 2.3
+            },
+            "TheSun": {
+              "count": 494,
+              "pct": 3.93
+            },
+            "Temperance": {
+              "count": 392,
+              "pct": 3.12
+            },
+            "TheDevil": {
+              "count": 278,
+              "pct": 2.21
+            }
+          }
+        },
+        "TheWorld only (no ending achievement)": {
+          "n": 102348,
+          "transition_types": {
+            "separate_playthrough": {
+              "count": 50380,
+              "pct": 49.22
+            },
+            "no_second_ending": {
+              "count": 48074,
+              "pct": 46.97
+            },
+            "save_reload_sweep": {
+              "count": 3894,
+              "pct": 3.8
+            }
+          },
+          "second_ending": {
+            "TheStar": 16015,
+            "TheSun": 18357,
+            "Temperance": 12121,
+            "TheTower": 6156,
+            "TheDevil": 1625
+          },
+          "unlocked_within_4h_of_first": {
+            "TheStar": {
+              "count": 1577,
+              "pct": 1.54
+            },
+            "TheSun": {
+              "count": 1762,
+              "pct": 1.72
+            },
+            "Temperance": {
+              "count": 1277,
+              "pct": 1.25
+            },
+            "TheDevil": {
+              "count": 149,
+              "pct": 0.15
+            },
+            "TheTower": {
+              "count": 73,
+              "pct": 0.07
+            }
+          }
+        }
+      },
+      "devil_total": {
+        "achievement_count": 23900,
+        "achievement_pct": 6.48,
+        "no_achievement_count": 102348,
+        "no_achievement_pct": 27.77,
+        "total_count": 126248,
+        "total_pct": 34.25,
+        "glitch_estimate": {
+          "co_sync_first_endings": 229765,
+          "world_missing_star_sun": {
+            "count": 159,
+            "n": 185243,
+            "pct": 0.09
+          },
+          "world_missing_star_sun_temperance": {
+            "count": 1692,
+            "n": 229765,
+            "pct": 0.74
+          },
+          "star_without_panam": {
+            "never": 743,
+            "later": 678,
+            "n": 91678,
+            "pct": 1.55
+          },
+          "failure_rate_low_pct": 0.09,
+          "failure_rate_high_pct": 1.55,
+          "expected_glitched_low": 197,
+          "expected_glitched_high": 3561
+        },
+        "adjusted_low_count": 122687,
+        "adjusted_low_pct": 33.29,
+        "adjusted_high_count": 126051,
+        "adjusted_high_pct": 34.2
+      }
+    },
+    "pl": {
+      "title": "Phantom Liberty",
+      "completed_runs": 199216,
+      "offline_sync_ties": 16598,
+      "strict_sample_n": 182618,
+      "first_ending_distribution": {
+        "KingOfTheWands": {
+          "count": 93694,
+          "pct": 51.31
+        },
+        "KingOfTheSwords": {
+          "count": 38546,
+          "pct": 21.11
+        },
+        "KingOfThePentacles": {
+          "count": 31180,
+          "pct": 17.07
+        },
+        "KingOfTheCups": {
+          "count": 19198,
+          "pct": 10.51
+        }
+      },
+      "unlock_rates": {
+        "KingOfTheWands": {
+          "count": 127342,
+          "pct": 69.73
+        },
+        "KingOfTheCups": {
+          "count": 64050,
+          "pct": 35.07
+        },
+        "KingOfTheSwords": {
+          "count": 81419,
+          "pct": 44.58
+        },
+        "KingOfThePentacles": {
+          "count": 77494,
+          "pct": 42.44
+        }
+      },
+      "first_vs_unlock_gap": {
+        "KingOfTheWands": {
+          "first_ending_pct": 51.31,
+          "unlock_pct": 69.73,
+          "inflation_pp": 18.42,
+          "inflation_ratio": 1.36
+        },
+        "KingOfTheCups": {
+          "first_ending_pct": 10.51,
+          "unlock_pct": 35.07,
+          "inflation_pp": 24.56,
+          "inflation_ratio": 3.34
+        },
+        "KingOfTheSwords": {
+          "first_ending_pct": 21.11,
+          "unlock_pct": 44.58,
+          "inflation_pp": 23.47,
+          "inflation_ratio": 2.11
+        },
+        "KingOfThePentacles": {
+          "first_ending_pct": 17.07,
+          "unlock_pct": 42.44,
+          "inflation_pp": 25.37,
+          "inflation_ratio": 2.49
+        }
+      },
+      "transitions": {
+        "KingOfTheCups": {
+          "n": 19198,
+          "transition_types": {
+            "no_second_ending": {
+              "count": 9644,
+              "pct": 50.23
+            },
+            "save_reload_sweep": {
+              "count": 4212,
+              "pct": 21.94
+            },
+            "separate_playthrough": {
+              "count": 5342,
+              "pct": 27.83
+            }
+          },
+          "second_ending": {
+            "KingOfThePentacles": 6303,
+            "KingOfTheSwords": 690,
+            "KingOfTheWands": 2561
+          },
+          "unlocked_within_4h_of_first": {
+            "KingOfTheWands": {
+              "count": 461,
+              "pct": 2.4
+            },
+            "KingOfTheSwords": {
+              "count": 382,
+              "pct": 1.99
+            },
+            "KingOfThePentacles": {
+              "count": 4075,
+              "pct": 21.23
+            }
+          }
+        },
+        "KingOfThePentacles": {
+          "n": 31180,
+          "transition_types": {
+            "separate_playthrough": {
+              "count": 10238,
+              "pct": 32.84
+            },
+            "no_second_ending": {
+              "count": 18421,
+              "pct": 59.08
+            },
+            "save_reload_sweep": {
+              "count": 2521,
+              "pct": 8.09
+            }
+          },
+          "second_ending": {
+            "KingOfTheWands": 6195,
+            "KingOfTheCups": 5394,
+            "KingOfTheSwords": 1170
+          },
+          "unlocked_within_4h_of_first": {
+            "KingOfTheWands": {
+              "count": 367,
+              "pct": 1.18
+            },
+            "KingOfTheCups": {
+              "count": 2363,
+              "pct": 7.58
+            },
+            "KingOfTheSwords": {
+              "count": 271,
+              "pct": 0.87
+            }
+          }
+        },
+        "KingOfTheSwords": {
+          "n": 38546,
+          "transition_types": {
+            "no_second_ending": {
+              "count": 19690,
+              "pct": 51.08
+            },
+            "separate_playthrough": {
+              "count": 11729,
+              "pct": 30.43
+            },
+            "save_reload_sweep": {
+              "count": 7127,
+              "pct": 18.49
+            }
+          },
+          "second_ending": {
+            "KingOfTheCups": 2768,
+            "KingOfThePentacles": 3306,
+            "KingOfTheWands": 12782
+          },
+          "unlocked_within_4h_of_first": {
+            "KingOfTheWands": {
+              "count": 7047,
+              "pct": 18.28
+            },
+            "KingOfTheCups": {
+              "count": 278,
+              "pct": 0.72
+            },
+            "KingOfThePentacles": {
+              "count": 296,
+              "pct": 0.77
+            }
+          }
+        },
+        "KingOfTheWands": {
+          "n": 93694,
+          "transition_types": {
+            "separate_playthrough": {
+              "count": 22685,
+              "pct": 24.21
+            },
+            "no_second_ending": {
+              "count": 53850,
+              "pct": 57.47
+            },
+            "save_reload_sweep": {
+              "count": 17159,
+              "pct": 18.31
+            }
+          },
+          "second_ending": {
+            "KingOfTheCups": 7678,
+            "KingOfTheSwords": 24432,
+            "KingOfThePentacles": 7734
+          },
+          "unlocked_within_4h_of_first": {
+            "KingOfTheCups": {
+              "count": 1057,
+              "pct": 1.13
+            },
+            "KingOfTheSwords": {
+              "count": 16680,
+              "pct": 17.8
+            },
+            "KingOfThePentacles": {
+              "count": 1062,
+              "pct": 1.13
+            }
+          }
+        }
+      }
+    }
+  },
+  "world_cosync": {
+    "TheStar": {
+      "n": 119034,
+      "within_grace": {
+        "count": 100933,
+        "pct": 84.79
+      },
+      "world_later_lt_2h": {
+        "count": 9,
+        "pct": 0.01
+      },
+      "world_later_ge_2h": {
+        "count": 105,
+        "pct": 0.09
+      },
+      "world_earlier": {
+        "count": 17944,
+        "pct": 15.07
+      },
+      "no_world": {
+        "count": 43,
+        "pct": 0.04
+      }
+    },
+    "TheSun": {
+      "n": 123398,
+      "within_grace": {
+        "count": 102669,
+        "pct": 83.2
+      },
+      "world_later_lt_2h": {
+        "count": 7,
+        "pct": 0.01
+      },
+      "world_later_ge_2h": {
+        "count": 113,
+        "pct": 0.09
+      },
+      "world_earlier": {
+        "count": 20527,
+        "pct": 16.63
+      },
+      "no_world": {
+        "count": 82,
+        "pct": 0.07
+      }
+    },
+    "Temperance": {
+      "n": 63142,
+      "within_grace": {
+        "count": 46883,
+        "pct": 74.25
+      },
+      "world_later_lt_2h": {
+        "count": 38,
+        "pct": 0.06
+      },
+      "world_later_ge_2h": {
+        "count": 1256,
+        "pct": 1.99
+      },
+      "world_earlier": {
+        "count": 13849,
+        "pct": 21.93
+      },
+      "no_world": {
+        "count": 1116,
+        "pct": 1.77
+      }
+    },
+    "TheDevil": {
+      "n": 29776,
+      "within_grace": {
+        "count": 5349,
+        "pct": 17.96
+      },
+      "world_later_lt_2h": {
+        "count": 19053,
+        "pct": 63.99
+      },
+      "world_later_ge_2h": {
+        "count": 2623,
+        "pct": 8.81
+      },
+      "world_earlier": {
+        "count": 2281,
+        "pct": 7.66
+      },
+      "no_world": {
+        "count": 470,
+        "pct": 1.58
+      }
+    },
+    "TheTower": {
+      "n": 20550,
+      "within_grace": {
+        "count": 88,
+        "pct": 0.43
+      },
+      "world_later_lt_2h": {
+        "count": 613,
+        "pct": 2.98
+      },
+      "world_later_ge_2h": {
+        "count": 10121,
+        "pct": 49.25
+      },
+      "world_earlier": {
+        "count": 6689,
+        "pct": 32.55
+      },
+      "no_world": {
+        "count": 3039,
+        "pct": 14.79
+      }
+    },
+    "KingOfTheWands": {
+      "n": 34741,
+      "within_grace": {
+        "count": 72,
+        "pct": 0.21
+      },
+      "world_later_lt_2h": {
+        "count": 824,
+        "pct": 2.37
+      },
+      "world_later_ge_2h": {
+        "count": 21592,
+        "pct": 62.15
+      },
+      "world_earlier": {
+        "count": 7356,
+        "pct": 21.17
+      },
+      "no_world": {
+        "count": 4897,
+        "pct": 14.1
+      }
+    },
+    "KingOfTheCups": {
+      "n": 7958,
+      "within_grace": {
+        "count": 13,
+        "pct": 0.16
+      },
+      "world_later_lt_2h": {
+        "count": 70,
+        "pct": 0.88
+      },
+      "world_later_ge_2h": {
+        "count": 4989,
+        "pct": 62.69
+      },
+      "world_earlier": {
+        "count": 1671,
+        "pct": 21.0
+      },
+      "no_world": {
+        "count": 1215,
+        "pct": 15.27
+      }
+    },
+    "KingOfTheSwords": {
+      "n": 12641,
+      "within_grace": {
+        "count": 15,
+        "pct": 0.12
+      },
+      "world_later_lt_2h": {
+        "count": 126,
+        "pct": 1.0
+      },
+      "world_later_ge_2h": {
+        "count": 6058,
+        "pct": 47.92
+      },
+      "world_earlier": {
+        "count": 4188,
+        "pct": 33.13
+      },
+      "no_world": {
+        "count": 2254,
+        "pct": 17.83
+      }
+    },
+    "KingOfThePentacles": {
+      "n": 10963,
+      "within_grace": {
+        "count": 11,
+        "pct": 0.1
+      },
+      "world_later_lt_2h": {
+        "count": 68,
+        "pct": 0.62
+      },
+      "world_later_ge_2h": {
+        "count": 5883,
+        "pct": 53.66
+      },
+      "world_earlier": {
+        "count": 2879,
+        "pct": 26.26
+      },
+      "no_world": {
+        "count": 2122,
+        "pct": 19.36
+      }
+    }
+  },
+  "unmarked_breakdown": {
+    "n": 106121,
+    "buckets": {
+      "no_named_ending": {
+        "count": 48501,
+        "pct": 45.7,
+        "flagged": 447
+      },
+      "named_not_devil": {
+        "count": 43347,
+        "pct": 40.85,
+        "flagged": 1446
+      },
+      "devil_lt_4h": {
+        "count": 166,
+        "pct": 0.16,
+        "flagged": 10
+      },
+      "devil_4h_to_24h": {
+        "count": 255,
+        "pct": 0.24,
+        "flagged": 18
+      },
+      "devil_ge_24h": {
+        "count": 13852,
+        "pct": 13.05,
+        "flagged": 1852
+      }
+    }
+  },
+  "route_availability": {
+    "TheStar": {
+      "n": 95012,
+      "panam": {
+        "count": 93450,
+        "pct": 98.36
+      },
+      "rogue": {
+        "count": 62948,
+        "pct": 66.25
+      },
+      "neither": {
+        "count": 1028,
+        "pct": 1.08
+      },
+      "neither_no_later_ending": {
+        "count": 453,
+        "pct": 0.48
+      }
+    },
+    "TheSun": {
+      "n": 96956,
+      "panam": {
+        "count": 83302,
+        "pct": 85.92
+      },
+      "rogue": {
+        "count": 93567,
+        "pct": 96.5
+      },
+      "neither": {
+        "count": 1924,
+        "pct": 1.98
+      },
+      "neither_no_later_ending": {
+        "count": 949,
+        "pct": 0.98
+      }
+    },
+    "Temperance": {
+      "n": 46873,
+      "panam": {
+        "count": 40257,
+        "pct": 85.89
+      },
+      "rogue": {
+        "count": 38039,
+        "pct": 81.15
+      },
+      "neither": {
+        "count": 2374,
+        "pct": 5.06
+      },
+      "neither_no_later_ending": {
+        "count": 1231,
+        "pct": 2.63
+      }
+    },
+    "TheDevil": {
+      "n": 25260,
+      "panam": {
+        "count": 15070,
+        "pct": 59.66
+      },
+      "rogue": {
+        "count": 12222,
+        "pct": 48.38
+      },
+      "neither": {
+        "count": 8990,
+        "pct": 35.59
+      },
+      "neither_no_later_ending": {
+        "count": 4041,
+        "pct": 16.0
+      }
+    },
+    "TheTower": {
+      "n": 12781,
+      "panam": {
+        "count": 10003,
+        "pct": 78.26
+      },
+      "rogue": {
+        "count": 8178,
+        "pct": 63.99
+      },
+      "neither": {
+        "count": 2295,
+        "pct": 17.96
+      },
+      "neither_no_later_ending": {
+        "count": 1056,
+        "pct": 8.26
+      }
+    },
+    "TheWorld only (no ending achievement)": {
+      "n": 106121,
+      "panam": {
+        "count": 35172,
+        "pct": 33.14
+      },
+      "rogue": {
+        "count": 22297,
+        "pct": 21.01
+      },
+      "neither": {
+        "count": 67024,
+        "pct": 63.16
+      },
+      "neither_no_later_ending": {
+        "count": 33985,
+        "pct": 32.02
+      }
+    }
+  },
+  "pl_vs_main": {
+    "by_pl_status": {
+      "pl_before": {
+        "n": 41599,
+        "pct": {
+          "TheSun": 30.14,
+          "TheStar": 17.49,
+          "Temperance": 13.63,
+          "TheDevil": 3.32,
+          "TheWorld only (no ending achievement)": 5.42,
+          "TheTower": 29.98
+        },
+        "devil_plus_world_only": 8.75
+      },
+      "pl_after": {
+        "n": 151623,
+        "pct": {
+          "TheSun": 27.06,
+          "TheStar": 26.45,
+          "Temperance": 12.67,
+          "TheDevil": 7.38,
+          "TheWorld only (no ending achievement)": 26.28,
+          "TheTower": 0.16
+        },
+        "devil_plus_world_only": 33.66
+      },
+      "no_pl_ending": {
+        "n": 189781,
+        "pct": {
+          "TheSun": 22.86,
+          "TheStar": 25.1,
+          "Temperance": 11.59,
+          "TheDevil": 6.69,
+          "TheWorld only (no ending achievement)": 33.73,
+          "TheTower": 0.04
+        },
+        "devil_plus_world_only": 40.42
+      }
+    },
+    "by_pl_status_no_tower": {
+      "pl_before": {
+        "n": 29126,
+        "pct": {
+          "TheSun": 43.05,
+          "TheStar": 24.98,
+          "Temperance": 19.47,
+          "TheDevil": 4.74,
+          "TheWorld only (no ending achievement)": 7.75
+        },
+        "devil_plus_world_only": 12.49
+      },
+      "pl_after": {
+        "n": 151386,
+        "pct": {
+          "TheSun": 27.1,
+          "TheStar": 26.49,
+          "Temperance": 12.69,
+          "TheDevil": 7.39,
+          "TheWorld only (no ending achievement)": 26.32
+        },
+        "devil_plus_world_only": 33.71
+      },
+      "no_pl_ending": {
+        "n": 189710,
+        "pct": {
+          "TheSun": 22.87,
+          "TheStar": 25.11,
+          "Temperance": 11.59,
+          "TheDevil": 6.69,
+          "TheWorld only (no ending achievement)": 33.74
+        },
+        "devil_plus_world_only": 40.43
+      }
+    },
+    "pl_era_no_tower": {
+      "pl_before": {
+        "n": 29126,
+        "pct": {
+          "TheSun": 43.05,
+          "TheStar": 24.98,
+          "Temperance": 19.47,
+          "TheDevil": 4.74,
+          "TheWorld only (no ending achievement)": 7.75
+        },
+        "devil_plus_world_only": 12.49
+      },
+      "pl_after": {
+        "n": 50017,
+        "pct": {
+          "TheSun": 28.13,
+          "TheStar": 21.83,
+          "Temperance": 14.44,
+          "TheDevil": 8.83,
+          "TheWorld only (no ending achievement)": 26.76
+        },
+        "devil_plus_world_only": 35.6
+      },
+      "no_pl_ending": {
+        "n": 52645,
+        "pct": {
+          "TheSun": 23.72,
+          "TheStar": 21.86,
+          "Temperance": 14.36,
+          "TheDevil": 7.45,
+          "TheWorld only (no ending achievement)": 32.61
+        },
+        "devil_plus_world_only": 40.06
+      }
+    },
+    "pl_era_by_routes": {
+      "both": {
+        "pl_before": {
+          "n": 24415,
+          "pct": {
+            "TheSun": 46.05,
+            "TheStar": 25.4,
+            "Temperance": 19.62,
+            "TheDevil": 4.19,
+            "TheWorld only (no ending achievement)": 4.74
+          },
+          "devil_plus_world_only": 8.93
+        },
+        "pl_after": {
+          "n": 27042,
+          "pct": {
+            "TheSun": 42.45,
+            "TheStar": 24.72,
+            "Temperance": 17.64,
+            "TheDevil": 6.86,
+            "TheWorld only (no ending achievement)": 8.34
+          },
+          "devil_plus_world_only": 15.19
+        },
+        "no_pl_ending": {
+          "n": 23786,
+          "pct": {
+            "TheSun": 40.68,
+            "TheStar": 27.28,
+            "Temperance": 18.39,
+            "TheDevil": 4.5,
+            "TheWorld only (no ending achievement)": 9.15
+          },
+          "devil_plus_world_only": 13.66
+        }
+      },
+      "panam_only": {
+        "pl_before": {
+          "n": 2143,
+          "pct": {
+            "TheSun": 12.37,
+            "TheStar": 45.68,
+            "Temperance": 16.66,
+            "TheDevil": 7.09,
+            "TheWorld only (no ending achievement)": 18.2
+          },
+          "devil_plus_world_only": 25.29
+        },
+        "pl_after": {
+          "n": 8243,
+          "pct": {
+            "TheSun": 4.03,
+            "TheStar": 49.42,
+            "Temperance": 12.48,
+            "TheDevil": 8.42,
+            "TheWorld only (no ending achievement)": 25.65
+          },
+          "devil_plus_world_only": 34.07
+        },
+        "no_pl_ending": {
+          "n": 9818,
+          "pct": {
+            "TheSun": 3.7,
+            "TheStar": 49.13,
+            "Temperance": 13.59,
+            "TheDevil": 7.72,
+            "TheWorld only (no ending achievement)": 25.86
+          },
+          "devil_plus_world_only": 33.58
+        }
+      },
+      "rogue_only": {
+        "pl_before": {
+          "n": 1350,
+          "pct": {
+            "TheSun": 57.63,
+            "TheStar": 3.63,
+            "Temperance": 26.59,
+            "TheDevil": 3.48,
+            "TheWorld only (no ending achievement)": 8.67
+          },
+          "devil_plus_world_only": 12.15
+        },
+        "pl_after": {
+          "n": 3251,
+          "pct": {
+            "TheSun": 55.89,
+            "TheStar": 0.71,
+            "Temperance": 22.27,
+            "TheDevil": 6.34,
+            "TheWorld only (no ending achievement)": 14.8
+          },
+          "devil_plus_world_only": 21.13
+        },
+        "no_pl_ending": {
+          "n": 3484,
+          "pct": {
+            "TheSun": 55.65,
+            "TheStar": 1.21,
+            "Temperance": 22.68,
+            "TheDevil": 5.8,
+            "TheWorld only (no ending achievement)": 14.67
+          },
+          "devil_plus_world_only": 20.46
+        }
+      },
+      "neither": {
+        "pl_before": {
+          "n": 1218,
+          "pct": {
+            "TheSun": 20.94,
+            "TheStar": 3.94,
+            "Temperance": 13.46,
+            "TheDevil": 13.14,
+            "TheWorld only (no ending achievement)": 48.52
+          },
+          "devil_plus_world_only": 61.66
+        },
+        "pl_after": {
+          "n": 11481,
+          "pct": {
+            "TheSun": 3.85,
+            "TheStar": 1.2,
+            "Temperance": 6.1,
+            "TheDevil": 14.49,
+            "TheWorld only (no ending achievement)": 74.36
+          },
+          "devil_plus_world_only": 88.85
+        },
+        "no_pl_ending": {
+          "n": 15557,
+          "pct": {
+            "TheSun": 3.28,
+            "TheStar": 0.98,
+            "Temperance": 6.82,
+            "TheDevil": 12.15,
+            "TheWorld only (no ending achievement)": 76.77
+          },
+          "devil_plus_world_only": 88.92
+        }
+      }
+    },
+    "pl_era_both_routes_pct": {
+      "pl_before": 83.83,
+      "pl_after": 54.07,
+      "no_pl_ending": 45.18
+    },
+    "king_to_main_pl_before": {
+      "KingOfTheWands": {
+        "n": 20911,
+        "pct": {
+          "TheSun": 37.93,
+          "TheStar": 22.28,
+          "Temperance": 16.58,
+          "TheDevil": 3.71,
+          "TheWorld only (no ending achievement)": 6.49,
+          "TheTower": 13.0
+        },
+        "devil_plus_world_only": 10.2
+      },
+      "KingOfTheCups": {
+        "n": 4570,
+        "pct": {
+          "TheSun": 33.3,
+          "TheStar": 18.84,
+          "Temperance": 16.81,
+          "TheDevil": 3.92,
+          "TheWorld only (no ending achievement)": 6.87,
+          "TheTower": 20.26
+        },
+        "devil_plus_world_only": 10.79
+      },
+      "KingOfTheSwords": {
+        "n": 6728,
+        "pct": {
+          "TheSun": 18.94,
+          "TheStar": 11.33,
+          "Temperance": 8.78,
+          "TheDevil": 2.07,
+          "TheWorld only (no ending achievement)": 4.74,
+          "TheTower": 54.15
+        },
+        "devil_plus_world_only": 6.81
+      },
+      "KingOfThePentacles": {
+        "n": 6210,
+        "pct": {
+          "TheSun": 21.13,
+          "TheStar": 12.27,
+          "Temperance": 9.36,
+          "TheDevil": 2.38,
+          "TheWorld only (no ending achievement)": 3.27,
+          "TheTower": 51.59
+        },
+        "devil_plus_world_only": 5.65
+      }
+    },
+    "king_to_main_pl_before_no_tower": {
+      "KingOfTheWands": {
+        "n": 18192,
+        "pct": {
+          "TheSun": 43.6,
+          "TheStar": 25.62,
+          "Temperance": 19.06,
+          "TheDevil": 4.26,
+          "TheWorld only (no ending achievement)": 7.46
+        },
+        "devil_plus_world_only": 11.72
+      },
+      "KingOfTheCups": {
+        "n": 3644,
+        "pct": {
+          "TheSun": 41.77,
+          "TheStar": 23.63,
+          "Temperance": 21.08,
+          "TheDevil": 4.91,
+          "TheWorld only (no ending achievement)": 8.62
+        },
+        "devil_plus_world_only": 13.53
+      },
+      "KingOfTheSwords": {
+        "n": 3085,
+        "pct": {
+          "TheSun": 41.3,
+          "TheStar": 24.7,
+          "Temperance": 19.16,
+          "TheDevil": 4.51,
+          "TheWorld only (no ending achievement)": 10.34
+        },
+        "devil_plus_world_only": 14.85
+      },
+      "KingOfThePentacles": {
+        "n": 3006,
+        "pct": {
+          "TheSun": 43.65,
+          "TheStar": 25.35,
+          "Temperance": 19.33,
+          "TheDevil": 4.92,
+          "TheWorld only (no ending achievement)": 6.75
+        },
+        "devil_plus_world_only": 11.68
+      }
+    },
+    "main_to_king_pl_after": {
+      "TheSun": {
+        "n": 37314,
+        "pct": {
+          "KingOfTheWands": 53.12,
+          "KingOfTheCups": 9.8,
+          "KingOfTheSwords": 20.29,
+          "KingOfThePentacles": 16.79
+        }
+      },
+      "TheStar": {
+        "n": 36809,
+        "pct": {
+          "KingOfTheWands": 50.27,
+          "KingOfTheCups": 9.58,
+          "KingOfTheSwords": 22.81,
+          "KingOfThePentacles": 17.34
+        }
+      },
+      "Temperance": {
+        "n": 17270,
+        "pct": {
+          "KingOfTheWands": 49.47,
+          "KingOfTheCups": 10.72,
+          "KingOfTheSwords": 21.93,
+          "KingOfThePentacles": 17.87
+        }
+      },
+      "TheDevil": {
+        "n": 9687,
+        "pct": {
+          "KingOfTheWands": 50.65,
+          "KingOfTheCups": 10.73,
+          "KingOfTheSwords": 20.44,
+          "KingOfThePentacles": 18.19
+        }
+      },
+      "TheWorld only (no ending achievement)": {
+        "n": 37178,
+        "pct": {
+          "KingOfTheWands": 46.68,
+          "KingOfTheCups": 9.74,
+          "KingOfTheSwords": 25.71,
+          "KingOfThePentacles": 17.88
+        }
+      }
+    },
+    "rusher_kings": {
+      "finish_rate": {
+        "rushers": {
+          "n": 33985,
+          "finished_pl": 3870,
+          "finished_pl_pct": 11.39
+        },
+        "world_only_not_rushers": {
+          "n": 72136,
+          "finished_pl": 36966,
+          "finished_pl_pct": 51.24
+        },
+        "everyone_else": {
+          "n": 276882,
+          "finished_pl": 144741,
+          "finished_pl_pct": 52.28
+        }
+      },
+      "all": {
+        "rushers": {
+          "n": 3865,
+          "pct": {
+            "KingOfTheWands": 59.79,
+            "KingOfTheCups": 15.83,
+            "KingOfTheSwords": 14.8,
+            "KingOfThePentacles": 9.57
+          }
+        },
+        "world_only_not_rushers": {
+          "n": 35507,
+          "pct": {
+            "KingOfTheWands": 46.19,
+            "KingOfTheCups": 9.36,
+            "KingOfTheSwords": 26.2,
+            "KingOfThePentacles": 18.25
+          }
+        },
+        "everyone_else": {
+          "n": 137479,
+          "pct": {
+            "KingOfTheWands": 51.89,
+            "KingOfTheCups": 10.42,
+            "KingOfTheSwords": 20.52,
+            "KingOfThePentacles": 17.16
+          }
+        }
+      },
+      "by_order": {
+        "pl_before": {
+          "rushers": {
+            "n": 316,
+            "pct": {
+              "KingOfTheWands": 61.39,
+              "KingOfTheCups": 17.41,
+              "KingOfTheSwords": 14.56,
+              "KingOfThePentacles": 6.65
+            }
+          },
+          "world_only_not_rushers": {
+            "n": 1878,
+            "pct": {
+              "KingOfTheWands": 61.98,
+              "KingOfTheCups": 13.79,
+              "KingOfTheSwords": 14.54,
+              "KingOfThePentacles": 9.69
+            }
+          },
+          "everyone_else": {
+            "n": 36225,
+            "pct": {
+              "KingOfTheWands": 53.98,
+              "KingOfTheCups": 11.75,
+              "KingOfTheSwords": 17.69,
+              "KingOfThePentacles": 16.58
+            }
+          }
+        },
+        "pl_after": {
+          "rushers": {
+            "n": 3549,
+            "pct": {
+              "KingOfTheWands": 59.65,
+              "KingOfTheCups": 15.69,
+              "KingOfTheSwords": 14.82,
+              "KingOfThePentacles": 9.83
+            }
+          },
+          "world_only_not_rushers": {
+            "n": 33629,
+            "pct": {
+              "KingOfTheWands": 45.31,
+              "KingOfTheCups": 9.11,
+              "KingOfTheSwords": 26.85,
+              "KingOfThePentacles": 18.73
+            }
+          },
+          "everyone_else": {
+            "n": 101254,
+            "pct": {
+              "KingOfTheWands": 51.15,
+              "KingOfTheCups": 9.95,
+              "KingOfTheSwords": 21.53,
+              "KingOfThePentacles": 17.37
+            }
+          }
+        }
+      }
+    }
+  },
+  "rusher_playtime": {
+    "groups": {
+      "rushers": {
+        "n": 33985,
+        "mean_h": 84.6,
+        "median_h": 58.8,
+        "p25_h": 38.4,
+        "p75_h": 93.7
+      },
+      "everyone_else": {
+        "n": 349018,
+        "mean_h": 186.0,
+        "median_h": 133.6,
+        "p25_h": 85.4,
+        "p75_h": 215.3
+      },
+      "single_ending_not_rushers": {
+        "n": 129724,
+        "mean_h": 126.4,
+        "median_h": 95.8,
+        "p25_h": 63.9,
+        "p75_h": 147.8
+      },
+      "single_ending_thedevil": {
+        "n": 8215,
+        "mean_h": 124.7,
+        "median_h": 91.0,
+        "p25_h": 58.9,
+        "p75_h": 144.8
+      },
+      "single_ending_star_sun_temperance": {
+        "n": 103689,
+        "mean_h": 127.7,
+        "median_h": 97.0,
+        "p25_h": 65.0,
+        "p75_h": 149.3
+      }
+    },
+    "vs_everyone_else": {
+      "p_less": 0.799,
+      "p_value": 0.0
+    },
+    "vs_single_ending": {
+      "p_less": 0.701,
+      "p_value": 0.0
+    }
+  },
+  "completionists": {
+    "endings_unlocked": {
+      "main": {
+        "n": 418728,
+        "counts": {
+          "0": {
+            "count": 48521,
+            "pct": 11.59
+          },
+          "1": {
+            "count": 136453,
+            "pct": 32.59
+          },
+          "2": {
+            "count": 72110,
+            "pct": 17.22
+          },
+          "3": {
+            "count": 45571,
+            "pct": 10.88
+          },
+          "4": {
+            "count": 48470,
+            "pct": 11.58
+          },
+          "5": {
+            "count": 67603,
+            "pct": 16.14
+          }
+        }
+      },
+      "pl": {
+        "n": 224699,
+        "counts": {
+          "0": {
+            "count": 0,
+            "pct": 0.0
+          },
+          "1": {
+            "count": 109483,
+            "pct": 48.72
+          },
+          "2": {
+            "count": 37792,
+            "pct": 16.82
+          },
+          "3": {
+            "count": 11804,
+            "pct": 5.25
+          },
+          "4": {
+            "count": 65620,
+            "pct": 29.2
+          }
+        }
+      }
+    },
+    "sets": {
+      "main_all": {
+        "base_n": 418728,
+        "count": 67603,
+        "pct": 16.14,
+        "flagged": 15410,
+        "flagged_pct": 22.79,
+        "clean_base_n": 379777,
+        "clean_count": 52193,
+        "clean_pct": 13.74,
+        "median_playtime_h": 220.7,
+        "one_sweep_pct": 0.25,
+        "median_span_days": 383.9
+      },
+      "main_base_four": {
+        "base_n": 418728,
+        "count": 100398,
+        "pct": 23.98,
+        "flagged": 26414,
+        "flagged_pct": 26.31,
+        "clean_base_n": 379777,
+        "clean_count": 73984,
+        "clean_pct": 19.48,
+        "median_playtime_h": 206.2,
+        "one_sweep_pct": 2.76,
+        "median_span_days": 22.9
+      },
+      "pl_all": {
+        "base_n": 224699,
+        "count": 65620,
+        "pct": 29.2,
+        "flagged": 13660,
+        "flagged_pct": 20.82,
+        "clean_base_n": 199216,
+        "clean_count": 51960,
+        "clean_pct": 26.08,
+        "median_playtime_h": 207.4,
+        "one_sweep_pct": 7.1,
+        "median_span_days": 3.0
+      },
+      "everything": {
+        "base_n": 216953,
+        "count": 56715,
+        "pct": 26.14,
+        "flagged": 13121,
+        "flagged_pct": 23.13,
+        "clean_base_n": 191511,
+        "clean_count": 43594,
+        "clean_pct": 22.76,
+        "median_playtime_h": 214.6,
+        "one_sweep_pct": 0.03,
+        "median_span_days": 361.2
+      }
+    }
+  },
+  "sampling_bias": {
+    "playtime_bands": {
+      "0-10h": {
+        "public_pct": 2.41,
+        "private_pct": 4.16
+      },
+      "10-30h": {
+        "public_pct": 7.28,
+        "private_pct": 7.01
+      },
+      "30-60h": {
+        "public_pct": 15.59,
+        "private_pct": 13.54
+      },
+      "60-100h": {
+        "public_pct": 21.04,
+        "private_pct": 18.59
+      },
+      "100-200h": {
+        "public_pct": 31.59,
+        "private_pct": 29.35
+      },
+      "200-500h": {
+        "public_pct": 18.67,
+        "private_pct": 21.66
+      },
+      "500h+": {
+        "public_pct": 3.43,
+        "private_pct": 5.7
+      }
+    },
+    "median_playtime_h": {
+      "public": 107.8,
+      "private": 116.6
+    },
+    "first_ending_public": {
+      "TheSun": 25.31,
+      "TheStar": 24.81,
+      "Temperance": 12.24,
+      "TheDevil": 6.6,
+      "TheWorld only (no ending achievement)": 27.71,
+      "TheTower": 3.34
+    },
+    "first_ending_reweighted_to_private": {
+      "TheSun": 25.54,
+      "TheStar": 25.01,
+      "Temperance": 12.34,
+      "TheDevil": 6.66,
+      "TheWorld only (no ending achievement)": 27.11,
+      "TheTower": 3.34
+    },
+    "finish_rate_public_pct": 76.51,
+    "finish_rate_reweighted_pct": 76.3,
+    "hanako_no_finish_100h": 19051,
+    "devil_if_hidden_finishers_none_devil_pct": 32.68,
+    "devil_if_hidden_finishers_all_devil_pct": 37.42
+  },
+  "story_funnel": {
+    "main": {
+      "base_n": 547306,
+      "finished": 418728,
+      "not_finished": 128578,
+      "stages": [
+        {
+          "stage": "Became a mercenary (end of prologue)",
+          "achievement": "TheFool",
+          "reached": 541180,
+          "pct_of_base": 98.88,
+          "pct_of_previous": 98.88
+        },
+        {
+          "stage": "Stole the Relic (end of Act 1)",
+          "achievement": "TheLovers",
+          "reached": 527809,
+          "pct_of_base": 96.44,
+          "pct_of_previous": 97.53
+        },
+        {
+          "stage": "Interrogated Hellman (Act 2)",
+          "achievement": "TheWheelOfFortune",
+          "reached": 497396,
+          "pct_of_base": 90.88,
+          "pct_of_previous": 94.24
+        },
+        {
+          "stage": "Talked with Hanako (end of Act 2)",
+          "achievement": "TheHightPriestess",
+          "reached": 466496,
+          "pct_of_base": 85.23,
+          "pct_of_previous": 93.79
+        },
+        {
+          "stage": "Finished the main story (any main ending)",
+          "achievement": null,
+          "reached": 418728,
+          "pct_of_base": 76.51,
+          "pct_of_previous": 89.76
+        }
+      ],
+      "stopped_after": {
+        "No story milestone": {
+          "count": 2421,
+          "pct_of_non_finishers": 1.88,
+          "median_playtime_h": 5.8
+        },
+        "Became a mercenary (end of prologue)": {
+          "count": 12015,
+          "pct_of_non_finishers": 9.34,
+          "median_playtime_h": 7.3
+        },
+        "Stole the Relic (end of Act 1)": {
+          "count": 30738,
+          "pct_of_non_finishers": 23.91,
+          "median_playtime_h": 22.4
+        },
+        "Interrogated Hellman (Act 2)": {
+          "count": 31890,
+          "pct_of_non_finishers": 24.8,
+          "median_playtime_h": 47.8
+        },
+        "Talked with Hanako (end of Act 2)": {
+          "count": 51514,
+          "pct_of_non_finishers": 40.06,
+          "median_playtime_h": 79.6
+        }
+      },
+      "most_common_stop": "Talked with Hanako (end of Act 2)"
+    },
+    "pl": {
+      "base_n": 293871,
+      "finished": 224699,
+      "not_finished": 69172,
+      "stages": [
+        {
+          "stage": "Saved President Myers (start)",
+          "achievement": "AllThePresidentsMen",
+          "reached": 291020,
+          "pct_of_base": 99.03,
+          "pct_of_previous": 99.03
+        },
+        {
+          "stage": "Defeated the Chimera (early)",
+          "achievement": "IHateSpider",
+          "reached": 287769,
+          "pct_of_base": 97.92,
+          "pct_of_previous": 98.88
+        },
+        {
+          "stage": "Finished Phantom Liberty (any King ending)",
+          "achievement": null,
+          "reached": 224699,
+          "pct_of_base": 76.46,
+          "pct_of_previous": 78.08
+        }
+      ],
+      "stopped_after": {
+        "No story milestone": {
+          "count": 0,
+          "pct_of_non_finishers": 0.0,
+          "median_playtime_h": null
+        },
+        "Saved President Myers (start)": {
+          "count": 3397,
+          "pct_of_non_finishers": 4.91,
+          "median_playtime_h": 88.8
+        },
+        "Defeated the Chimera (early)": {
+          "count": 65775,
+          "pct_of_non_finishers": 95.09,
+          "median_playtime_h": 116.7
+        }
+      },
+      "most_common_stop": "Defeated the Chimera (early)"
+    }
+  }
+}
